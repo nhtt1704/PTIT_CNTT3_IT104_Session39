@@ -1,0 +1,16 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Iphone 14 Pro Max",
+            "price": 30000000,
+            "image": "https://res.cloudinary.com/dkxu197xt/image/upload/v1696343783/vqz6x2m4r4k3j0z7qf4r.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Iphone 13 Pro Max",
+            "price": 25000000,
+            "image": "https://res.cloudinary.com/dkxu197xt/image/upload/v1696343783/vqz6x2m4r4k3j0z7qf4r.jpg"
+        }
+    ]
+}
